@@ -6,13 +6,13 @@ import { SiteFooter } from "@/components/SiteFooter";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Abhishek Vyas" },
+      { title: "Contact — Vishal Raval" },
       {
         name: "description",
         content:
           "Get in touch about booking platforms, admin dashboards, or guest-facing product UI.",
       },
-      { property: "og:title", content: "Contact — Abhishek Vyas" },
+      { property: "og:title", content: "Contact — Vishal Raval" },
       {
         property: "og:description",
         content:

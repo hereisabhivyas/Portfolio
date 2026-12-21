@@ -33,9 +33,9 @@ import sereneUserRooms from "@/assets/Serene stays(user)/Screenshot 2026-05-30 1
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Abhishek Vyas — Product UI & Booking Systems" },
+      { title: "Vishal Raval — Product UI & Booking Systems" },
       { name: "description", content: "Portfolio of booking platforms, admin dashboards, and guest experiences for Brozone and Serene Stays." },
-      { property: "og:title", content: "Abhishek Vyas — Product UI & Booking Systems" },
+      { property: "og:title", content: "Vishal Raval — Product UI & Booking Systems" },
       { property: "og:description", content: "Portfolio of booking platforms, admin dashboards, and guest experiences for Brozone and Serene Stays." },
     ],
   }),
@@ -131,9 +131,10 @@ function Index() {
               experiences that <span className="underline decoration-2 underline-offset-[10px]">feel calm</span>.
             </h1>
             <p className="mt-8 max-w-xl text-base text-muted-foreground md:text-lg">
-              Hi, I'm Abhishek Vyas. I build product UI for booking platforms,
-              admin dashboards, and customer-facing flows. The latest work below
-              comes from Brozone and Serene Stays.
+              Hi, I'm Vishal Raval, a full-time freelancer based in Gandhinagar. I
+              build product UI for booking platforms, admin dashboards, and
+              customer-facing flows. The latest work below comes from Brozone and
+              Serene Stays.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <Link
@@ -288,8 +289,8 @@ function Index() {
                 <dd className="mt-1 font-display text-lg">Product UI</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-widest text-muted-foreground">Studying</dt>
-                <dd className="mt-1 font-display text-lg">CS @ PDEU</dd>
+                <dt className="text-xs uppercase tracking-widest text-muted-foreground">Work</dt>
+                <dd className="mt-1 font-display text-lg">Full-time Freelancer</dd>
               </div>
             </dl>
           </div>

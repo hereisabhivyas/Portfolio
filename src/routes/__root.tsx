@@ -74,18 +74,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Abhishek Vyas — Booking & Reservation Systems" },
+      { title: "Vishal Raval — Booking & Reservation Systems" },
       {
         name: "description",
         content:
-          "Portfolio of Abhishek Vyas — designing booking and reservation systems for modern businesses.",
+          "Portfolio of Vishal Raval — designing booking and reservation systems for modern businesses.",
       },
-      { name: "author", content: "Abhishek Vyas" },
-      { property: "og:title", content: "Abhishek Vyas — Booking & Reservation Systems" },
+      { name: "author", content: "Vishal Raval" },
+      { property: "og:title", content: "Vishal Raval — Booking & Reservation Systems" },
       {
         property: "og:description",
         content:
-          "Portfolio of Abhishek Vyas — designing booking and reservation systems for modern businesses.",
+          "Portfolio of Vishal Raval — designing booking and reservation systems for modern businesses.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

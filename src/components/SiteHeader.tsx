@@ -39,7 +39,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
         <Link to="/" className="font-display text-lg font-semibold tracking-tight">
-          Abhishek<span className="text-muted-foreground">.</span>
+          Vishal<span className="text-muted-foreground">.</span>
         </Link>
         <nav className="hidden gap-8 text-sm md:flex">
           <Link
