@@ -144,10 +144,10 @@ function ContactPage() {
             <div>
               <p className="text-xs uppercase tracking-widest text-muted-foreground">Direct</p>
               <a
-                href="mailto:abhivyas571@gmail.com"
+                href="mailto:vkraval026@gmail.com"
                 className="mt-2 block font-display text-2xl underline underline-offset-4 hover:opacity-60"
               >
-                abhivyas571@gmail.com
+                vkraval026@gmail.com
               </a>
             </div>
             <div>
@@ -180,7 +180,7 @@ function ContactPage() {
                 </li>
                 <li>
                   <a
-                    href="mailto:abhivyas571@gmail.com"
+                    href="mailto:vkraval026@gmail.com"
                     className="hover:underline underline-offset-4"
                   >
                     Email ↗
